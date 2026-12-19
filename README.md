@@ -27,14 +27,14 @@ The dataset is published under the **CC BY-NC-SA 4.0** license. Attribute Olist 
 
 1. Create an empty PostgreSQL database named `P1_Olist`.
 2. Run `01_schema.sql`.
-3. Import the nine CSV files into their matching tables. In `psql`, use `\\copy` with the actual local file path. Load parent tables before dependent tables: customers, sellers, category translation, geolocation, products, orders, order items, order payments, and order reviews.
+3. Import the nine CSV files into their matching tables. In `psql`, use `\copy` with the actual local file path. Load parent tables before dependent tables: customers, sellers, category translation, geolocation, products, orders, order items, order payments, and order reviews.
 4. Run `02_data_validation.sql` and inspect all result sets.
 5. Run `03_business_performance.sql`, `04_product_analysis.sql`, and `05_customer_analytics.sql`.
 
 Example import command (replace the path with the local file path):
 
 ```sql
-\\copy customers FROM '/path/to/olist_customers_dataset.csv' WITH (FORMAT CSV, HEADER TRUE);
+\copy customers FROM '/path/to/olist_customers_dataset.csv' WITH (FORMAT CSV, HEADER TRUE);
 ```
 
 ## Metric definitions
