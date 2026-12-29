@@ -2,15 +2,15 @@
 
 This directory stores the original visual assets used in the Olist portfolio case study.
 
-## Expected files
+## Files
 
 | File | Purpose |
 |---|---|
-| `olist-database-schema.webp` | Database schema / ERD showing the nine source tables |
-| `olist-key-validation.webp` | Primary and composite key uniqueness and NULL checks |
-| `olist-foreign-key-validation.webp` | Referential integrity checks across six relationships |
-| `olist-category-mapping-validation.webp` | Genuine NULL categories and untranslated source category labels |
+| `ERD.png` | Database schema showing the nine source tables and field-level key structure |
+| `validation.png` | Primary and composite key uniqueness and NULL checks |
+| `FK valid.png` | Referential integrity checks across six selected relationships |
+| `category mapping.png` | Genuine NULL categories and untranslated source category labels |
 
-These images are supporting evidence for the Data Preparation & Validation section. The full SQL workflow remains in the repository's root SQL files.
+These images support the Data Preparation & Validation section of the portfolio case study. The full SQL workflow remains in the repository's root SQL files.
 
-Screenshots should show the SQL query and its result together where applicable.
+Screenshots show the SQL query and its result together where applicable. The schema image documents the table structures; logical relationships are validated separately in the SQL evidence.
