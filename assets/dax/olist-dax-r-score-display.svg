@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="560" viewBox="0 0 1120 560">
+<rect width="1120" height="560" rx="18" fill="#18212E"/>
+<rect x="1" y="1" width="1118" height="558" rx="17" fill="none" stroke="#39485B" stroke-width="2"/>
+<text x="32" y="36" font-family="Arial" font-size="15" font-weight="700" letter-spacing="1.5" fill="#7DD3C7">RFM SCORING · RANKX / ALL / CEILING / SKIP</text>
+<text x="32" y="72" font-family="Arial" font-size="25" font-weight="700" fill="#FFFFFF">R Score</text>
+<text x="32" y="99" font-family="Arial" font-size="14" fill="#96A2B2">Ranking-based Recency scoring · lower recency receives a higher score</text>
+<g font-family="monospace" font-size="18" fill="#E6EDF5">
+<text x="34" y="145">VAR CustomerRank =</text>
+<text x="34" y="176">    RANKX(</text>
+<text x="34" y="207">        ALL(&#39;public customers&#39;[customer_unique_id]),</text>
+<text x="34" y="238">        [Recency Days],</text>
+<text x="34" y="269">        ,</text>
+<text x="34" y="300">        ASC,</text>
+<text x="34" y="331">        SKIP</text>
+<text x="34" y="362">    )</text>
+<text x="34" y="393">VAR TotalCustomers =</text>
+<text x="34" y="424">    CALCULATE(</text>
+<text x="34" y="455">        [Customers],</text>
+<text x="34" y="486">        ALL(&#39;public customers&#39;[customer_unique_id])</text>
+<text x="34" y="517">    )</text>
+<text x="600" y="517">VAR RGroup = CEILING(DIVIDE(CustomerRank, TotalCustomers) * 5, 1)</text>
+<text x="600" y="548">RETURN  6 - RGroup</text>
+</g></svg>

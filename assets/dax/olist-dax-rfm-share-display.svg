@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="370" viewBox="0 0 1120 370">
+<rect width="1120" height="370" rx="18" fill="#18212E"/>
+<rect x="1" y="1" width="1118" height="368" rx="17" fill="none" stroke="#39485B" stroke-width="2"/>
+<text x="32" y="36" font-family="Arial" font-size="15" font-weight="700" letter-spacing="1.5" fill="#7DD3C7">FILTER CONTEXT · REMOVEFILTERS / CALCULATE / DIVIDE</text>
+<text x="32" y="72" font-family="Arial" font-size="25" font-weight="700" fill="#FFFFFF">RFM Customer %</text>
+<text x="32" y="99" font-family="Arial" font-size="14" fill="#96A2B2">Segment share of scored customers · removes only the RFM Segment filter</text>
+<g font-family="monospace" font-size="18" fill="#E6EDF5">
+<text x="34" y="150">DIVIDE(</text>
+<text x="34" y="181">    [RFM Customer Count],</text>
+<text x="34" y="212">    CALCULATE(</text>
+<text x="34" y="243">        [RFM Customer Count],</text>
+<text x="34" y="274">        REMOVEFILTERS(&#39;Customer RFM&#39;[RFM Segment])</text>
+<text x="34" y="305">    )</text>
+<text x="34" y="336">)</text>
+</g></svg>
