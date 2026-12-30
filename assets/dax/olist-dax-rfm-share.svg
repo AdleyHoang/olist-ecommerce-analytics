@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="345" viewBox="0 0 1120 345">
+<rect width="1120" height="345" rx="18" fill="#18212E"/>
+<rect x="1" y="1" width="1118" height="343" rx="17" fill="none" stroke="#39485B" stroke-width="2"/>
+<text x="32" y="34" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.5" fill="#7DD3C7">FILTER CONTEXT · REMOVEFILTERS / CALCULATE / DIVIDE</text>
+<text x="32" y="68" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF">RFM Customer %</text>
+<text x="32" y="94" font-family="Arial, sans-serif" font-size="14" fill="#96A2B2">Segment share of scored customers · removes only the RFM Segment filter</text>
+<text x="34" y="126" font-family="JetBrains Mono, Menlo, Consolas, monospace" font-size="17" xml:space="preserve"><tspan fill="#7DD3C7">DIVIDE</tspan><tspan fill="#E6EDF5">(</text>
+<text x="34" y="153" font-family="JetBrains Mono, Menlo, Consolas, monospace" font-size="17" xml:space="preserve"><tspan fill="#E6EDF5">    </tspan><tspan fill="#E7B17D">[RFM Customer Count]</tspan><tspan fill="#E6EDF5">,</tspan></text>
+<text x="34" y="180" font-family="JetBrains Mono, Menlo, Consolas, monospace" font-size="17" xml:space="preserve"><tspan fill="#E6EDF5">    </tspan><tspan fill="#7DC3C7">CALCULATE</tspan><tspan fill="#E6EDF5">(</tspan></text>
+<text x="34" y="207" font-family="JetBrains Mono, Menlo, Consolas, monospace" font-size="17" xml:space="preserve"><tspan fill="#E6EDF5">        </tspan><tspan fill="#E7B17D">[RFM Customer Count]</tspan><tspan fill="#E6EDF5">,</tspan></text>
+<text x="34" y="234" font-family="JetBrains Mono, Menlo, Consolas, monospace" font-size="17" xml:space="preserve"><tspan fill="#E6EDF5">        </tspan><tspan fill="#7DC3C7">REMOVEFILTERS</tspan><tspan fill="#E6EDF5">(</tspan><tspan fill="#A7D89B">&#39;Customer RFM&#39;</tspan><tspan fill="#E7B17D">[RFM Segment]</tspan><tspan fill="#E6EDF5">)</tspan></text>
+<text x="34" y="261" font-family="JetBrains Mono, Menlo, Consolas, monospace" font-size="17" xml:space="preserve"><tspan fill="#E6EDF5">    )</tspan></text>
+<text x="34" y="288" font-family="JetBrains Mono, Menlo, Consolas, monospace" font-size="17" xml:space="preserve"><tspan fill="#E6EDF5">)</tspan></text>
+</svg>
