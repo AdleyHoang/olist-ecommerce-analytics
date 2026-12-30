@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="350" viewBox="0 0 1120 350">
+<rect width="1120" height="350" rx="18" fill="#18212E"/>
+<rect x="1" y="1" width="1118" height="348" rx="17" fill="none" stroke="#39485B" stroke-width="2"/>
+<text x="32" y="36" font-family="Arial" font-size="15" font-weight="700" letter-spacing="1.5" fill="#7DD3C7">PRODUCT ANALYTICS · CALCULATE / ALL / DIVIDE</text>
+<text x="32" y="72" font-family="Arial" font-size="25" font-weight="700" fill="#FFFFFF">Sales Contribution</text>
+<text x="32" y="99" font-family="Arial" font-size="14" fill="#96A2B2">Category revenue share · preserves non-category filters</text>
+<g font-family="monospace" font-size="19" fill="#E6EDF5">
+<text x="34" y="145">DIVIDE(</text>
+<text x="34" y="174">    [Revenue],</text>
+<text x="34" y="203">    CALCULATE(</text>
+<text x="34" y="232">        [Revenue],</text>
+<text x="34" y="261">        ALL(&#39;public product_category_name_translation&#39;)</text>
+<text x="34" y="290">    )</text>
+<text x="34" y="319">)</text>
+</g></svg>
